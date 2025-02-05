@@ -34,6 +34,8 @@ This part is a bit trickier. You will need to obtain your TOTP secret, that is, 
 - TOTP secret: 'AB1C2DE3FG34H2IKJ' ← We need this one
 - TOTP token: '123456'
 
+<img src="https://github.com/user-attachments/assets/fd8532c0-6cab-4c02-b327-c8a5b77d9415" width="200" />
+
 ### No idea about how to obtain the secret?
 1. Go to https://www.ehu.eus/2FA/index.html
 2. Log in using your LDAP credentials
